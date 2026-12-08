@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@kinde/jwt-decoder':
         specifier: ^0.2.0
-        version: 0.2.7
+        version: 0.2.8
       jsrsasign:
         specifier: ^11.1.0
         version: 11.1.5
@@ -253,8 +253,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kinde/jwt-decoder@0.2.7':
-    resolution: {integrity: sha512-Hq2KzdjR/n/lo0T/BGM7ppKplubWfMaEojeAdt4LNYH2Igtan9U81wSx5hXSZW0gfML8aTZxPWDo3syuL9TEIA==}
+  '@kinde/jwt-decoder@0.2.8':
+    resolution: {integrity: sha512-mrfZO1U0o4Df5SqrVGdKTWFB6OyfB4WrbOVaOAzUN3ydeT/q5UoD4Ic5VfnHHAM35XjxhcNKaKI2Puu33G8WnA==}
 
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
@@ -852,7 +852,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kinde/jwt-decoder@0.2.7': {}
+  '@kinde/jwt-decoder@0.2.8': {}
 
   '@oxc-project/types@0.160.0': {}
 
